@@ -1,0 +1,107 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+
+  --main-background: #ffffff;
+}
+
+body {
+  width: 100%;
+  height: 100vh;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.header {
+  width: 100%;
+  padding: 28px 0;
+  height: 82px;
+}
+.header .row {
+  justify-content: space-between;
+}
+.container {
+  margin: auto;
+  width: calc(100% - 310px);
+}
+.menu {
+  display: none;
+}
+
+.header ul {
+  display: flex;
+}
+.header .icons ul {
+  gap: 24px;
+}
+.header .list ul {
+  gap: 60px;
+}
+
+.list a {
+  color: #3a3845;
+  font-family: "inter";
+  font-size: 14px;
+  line-height: 22px;
+}
+
+@media screen and (max-width: 430px) {
+  .header {
+    width: 100%;
+    padding: 20px 0;
+  }
+
+  .header .list {
+    display: none;
+  }
+
+  .header .icons li:not(li:last-of-type) {
+    display: none;
+  }
+
+  .menu {
+    display: block;
+  }
+
+  .container {
+    width: calc(100% - 40px);
+    margin: auto;
+  }
+}
+
+@media screen and (min-width: 430px) and (max-width: 1000px) {
+  .header {
+    width: 100%;
+    padding: 20px 0;
+  }
+
+  .header .list {
+    display: none;
+  }
+
+  .header .icons li:not(li:last-of-type) {
+    display: none;
+  }
+
+  .menu {
+    display: block;
+  }
+
+  .container {
+    width: calc(100% - 100px);
+    margin: auto;
+  }
+}
