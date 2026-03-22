@@ -4,6 +4,7 @@
   box-sizing: border-box;
 
   --main-background: #ffffff;
+  --primary-text: #3a3845;
 }
 
 body {
@@ -52,15 +53,34 @@ a {
 }
 
 .list a {
-  color: #3a3845;
+  color: var(--primary-text);
   font-family: "inter";
   font-size: 14px;
   line-height: 22px;
 }
 
+.collections {
+  padding: 30px 0px;
+  --children-per-row: 4;
+  --gap-size: 30px;
+  width: 100%;
+}
+.collection img {
+  width: 100%;
+}
+.collections .row {
+  gap: var(--gap-size);
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.collections .collection {
+  text-align: center;
+  position: relative;
+  width: calc((100% - 30px * 3) / 4);
+}
+
 @media screen and (max-width: 430px) {
   .header {
-    width: 100%;
     padding: 20px 0;
   }
 
@@ -80,11 +100,19 @@ a {
     width: calc(100% - 40px);
     margin: auto;
   }
+
+  .collections {
+    --children-per-row: 1;
+  }
+
+  .collections .collection {
+    text-align: center;
+    width: 100%;
+  }
 }
 
 @media screen and (min-width: 430px) and (max-width: 1000px) {
   .header {
-    width: 100%;
     padding: 20px 0;
   }
 
@@ -102,6 +130,17 @@ a {
 
   .container {
     width: calc(100% - 100px);
+  }
+  .collections {
+    width: 100%;
+    --children-per-row: 2;
+  }
+
+  .collections .container {
     margin: auto;
+  }
+  .collections .collection {
+    text-align: center;
+    width: calc(50% - 15px);
   }
 }
