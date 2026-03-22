@@ -5,11 +5,13 @@
 
   --main-background: #ffffff;
   --primary-text: #3a3845;
+  --secondary-text: #807f86;
 }
 
 body {
   width: 100%;
   padding-bottom: 50px;
+  font-family: "Inter", sans-serif;
 }
 
 ul {
@@ -54,7 +56,6 @@ a {
 
 .list a {
   color: var(--primary-text);
-  font-family: "inter";
   font-size: 14px;
   line-height: 22px;
 }
@@ -84,11 +85,16 @@ a {
   width: 100%;
   text-align: center;
 }
-.BestSection h2 {
-  text-transform: uppercase;
+.BestSection p {
+  color: var(--secondary-text);
 }
 .BestSection {
   margin-top: 60px;
+}
+.BestSection h2 {
+  padding: 48px 0;
+  height: 36px;
+  text-transform: uppercase;
 }
 .BestSection .card {
   width: calc(25% - 22.5px);
